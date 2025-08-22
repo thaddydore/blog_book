@@ -1,0 +1,26 @@
+<html lang='en'>
+	<head>
+		<meta charset='UTF-8' />
+		<meta name='viewport' content='width=device-width, initial-scale=1.0' />
+		<meta http-equiv='X-UA-Compatible' content='ie=edge' />
+		<link rel='stylesheet' href='/css/signup.css' />
+		<title>Sign In</title>
+	</head>
+	<body>
+		<div class='container'>
+			<h1>Sign In</h1>
+			<form action='/signin' method='POST' id='signinForm'>
+				<div class='form-group'>
+					<label for='email'>Email</label>
+					<input type='email' name='email' id='email' placeholder='john@example.com' required />
+				</div>
+				<div class='form-group'>
+					<label for='password'>Password</label>
+					<input type='password' name='password' id='password' placeholder='secret' required />
+				</div>
+				<button type='button' id='submitBtn'>Sign In</button>
+			</form>
+		</div>
+		<script src='/js/signin.js' type='module'></script>
+	</body>
+</html>

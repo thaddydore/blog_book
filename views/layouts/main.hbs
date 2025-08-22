@@ -1,0 +1,45 @@
+<html>
+	<head>
+		<title>Thaddydore blog</title>
+		<link rel='stylesheet' href='/css/style.css' />
+		<link rel='stylesheet' href='/css/profile.css' />
+		<link rel='stylesheet' href='/css/nav.css' />
+	</head>
+	<body>
+		<nav class='main-nav'>
+			<div class='nav-container'>
+				<div class='nav-logo'>
+					<a href='/' class='logo'>Thaddydore Blog</a>
+				</div>
+				<div class='nav-links' id='navLinks'>
+					<a href='/about' class='nav-link'>About</a>
+					<a href='/contact' class='nav-link'>Contact</a>
+					{{#if user}}
+						<a href='/profile' class='nav-link'>Profile</a>
+						<a href='/article/create' class='nav-link highlight'>Create Article</a>
+					{{/if}}
+					<div class='auth-links'>
+						{{#unless user}}
+							<a href='/signin' class='nav-link signin'>Sign In</a>
+							<a href='/signup' class='nav-link signup'>Sign Up</a>
+						{{/unless}}
+
+						{{#if user}}
+							<button id='logoutBtn'>Logout</button>
+						{{/if}}
+					</div>
+				</div>
+				<button class='hamburger' id='hamburger' aria-label='Toggle navigation'>
+					<span class='hamburger-line'></span>
+					<span class='hamburger-line'></span>
+					<span class='hamburger-line'></span>
+				</button>
+			</div>
+		</nav>
+
+		<main>
+			{{{body}}}
+			<script src='/js/home.js' type='module'></script>
+		</main>
+	</body>
+</html>

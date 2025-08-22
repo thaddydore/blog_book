@@ -1,0 +1,131 @@
+/* Article Form Styles */
+:root {
+	--primary-color: #4a6bff;
+	--primary-hover: #3a56d4;
+	--text-color: #333;
+	--light-gray: #f5f7fa;
+	--border-color: #e1e4e8;
+	--shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	--transition: all 0.3s ease;
+}
+
+.article-form-container {
+	max-width: 800px;
+	margin: 2rem auto;
+	padding: 2rem;
+	background: white;
+	border-radius: 12px;
+	box-shadow: var(--shadow);
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.article-form-container h1 {
+	color: var(--primary-color);
+	text-align: center;
+	margin-bottom: 2rem;
+	font-size: 2.2rem;
+	position: relative;
+	padding-bottom: 1rem;
+}
+
+.article-form-container h1::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 80px;
+	height: 4px;
+	background: var(--primary-color);
+	border-radius: 2px;
+}
+
+.form-group {
+	margin-bottom: 1.8rem;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 0.8rem;
+	font-weight: 600;
+	color: var(--text-color);
+	font-size: 1.1rem;
+}
+
+.form-control {
+	width: 100%;
+	padding: 1rem;
+	font-size: 1rem;
+	border: 2px solid var(--border-color);
+	border-radius: 8px;
+	transition: var(--transition);
+	background-color: #f9fafc;
+	font-family: inherit;
+}
+
+.form-control:focus {
+	outline: none;
+	border-color: var(--primary-color);
+	box-shadow: 0 0 0 3px rgba(74, 107, 255, 0.2);
+	background-color: white;
+}
+
+textarea.form-control {
+	min-height: 200px;
+	resize: vertical;
+}
+
+.btn-primary {
+	display: inline-block;
+	padding: 0.8rem 2rem;
+	background-color: var(--primary-color);
+	color: white;
+	border: none;
+	border-radius: 8px;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: var(--transition);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	width: 100%;
+	margin-top: 1rem;
+}
+
+.btn-primary:hover {
+	background-color: var(--primary-hover);
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px rgba(74, 107, 255, 0.3);
+}
+
+.btn-primary:active {
+	transform: translateY(0);
+}
+
+/* Character counter */
+.char-counter {
+	text-align: right;
+	font-size: 0.85rem;
+	color: #666;
+	margin-top: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.article-form-container {
+		margin: 1rem;
+		padding: 1.5rem;
+	}
+
+	.article-form-container h1 {
+		font-size: 1.8rem;
+	}
+
+	.form-control {
+		padding: 0.8rem;
+	}
+
+	.btn-primary {
+		padding: 0.7rem 1.5rem;
+	}
+}

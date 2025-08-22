@@ -1,0 +1,32 @@
+<div class='blog-container'>
+	<header class='blog-header'>
+		<h1>Welcome to Thaddydore Blog</h1>
+		<p class='blog-intro'>Discover the latest articles and insights on technology and development.</p>
+	</header>
+
+	<main class='blog-posts'>
+		<h2>Latest Articles</h2>
+		{{#if articles.length}}
+			<ol class='article-list'>
+				{{#each articles}}
+					<li class='article-item'>
+						<article class='post-card'>
+							<h3 class='post-title'>
+								<a href='/article/{{_id}}'>{{title}}</a>
+							</h3>
+							<p class='post-excerpt'>{{content}}</p>
+							<div class='post-meta'>
+								{{#if author}}
+									<span class='post-author'>By {{author.firstName}} {{author.lastName}}</span>
+								{{/if}}
+								<a href='/article/{{_id}}' class='read-more'>Read more →</a>
+							</div>
+						</article>
+					</li>
+				{{/each}}
+			</ol>
+		{{else}}
+			<p>No articles found. Be the first to <a href='/article/create'>create one</a>!</p>
+		{{/if}}
+	</main>
+</div>
